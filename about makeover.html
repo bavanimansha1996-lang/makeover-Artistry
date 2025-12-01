@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AboutUs page</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=location_on" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <style>
+        .container{
+            Width:1200px;
+            height:500px;
+            border:6px solid grey;
+            display:grid;
+            grid-template-columns: 800px 400px;
+            place-items: center;
+            align-items: center;
+            justify-items: center;
+            text-align: justify;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-left:150px;
+        }
+        .container20{
+             Width:1200px;
+            height:500px;
+            border:none;
+            display:grid;
+            grid-template-columns: 400px 800px;
+            place-items: center;
+            align-items: center;
+            justify-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+             margin-left:150px;
+            
+        }
+        .card21{
+            width:400px;
+            height:300px;
+        }
+    @media(min-width:786px) and (max-width:1200px){
+    .container20{
+        
+       grid-template-columns: 400px 800px;
+        
+}
+}
+        
+        nav{
+            width:100%;
+            height:100px;
+            background-color: purple;
+            margin-top: 10px;
+            display:flex;
+            text-align: center;
+            position:relative;
+       
+     }
+        a{
+            margin-right:10px;
+            margin-top:25px;
+            padding:5px;
+            color:white;
+            text-decoration: none;
+  font-weight:400;
+            font-size:x-large;
+           
+        }
+        nav a {
+            display: block;
+  color: white;
+  text-align: center;
+  justify-content: center;
+  margin-top:20px;
+  padding: 14px 16px;
+  text-decoration: none;
+  word-spacing: 70px;
+  
+}
+.searchbar{
+    width:350px;
+    height:55px;
+    background-color: rgb(192, 187, 187);
+    color:grey;
+    font-size: larger;
+    font-weight: bolder;
+    border:none;
+    border-radius: 15px;
+    background-image:url(searchicon.png) ;
+    background-repeat: no-repeat;
+    background-position-x: right;
+    margin-top:25px;
+    position: absolute;
+    right:120px;
+    
+}
+.fa-user{
+    color:white;
+    font-size: xx-large;
+    align-self: self-end;
+    position:absolute;
+    right:50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container8{
+    width:100vw;
+    height:400px;
+    display:grid;
+    background-color: purple;
+    grid-template-columns: 300px 300px 300px 300px;
+    column-gap:10px;
+    position:relative;
+}
+.box4{
+    width:300px;
+    height:400px;
+    line-height: 20px;
+    margin-left:0px;
+    margin-top: 0;
+    position:absolute;
+    top:0px;
+    text-align: justify;
+}
+.box5{
+    width:300px;
+    height:400px;
+    margin-left:0px;
+}
+.box6{
+    width:300px;
+    height:400px;
+    margin-left:0px;
+}
+.box7{
+    width:300px;
+    height:400px;
+    margin-left:0px;
+}
+@media(min-width:786px) and (max-width:1200px){
+    .container8{
+         grid-template-columns: 300px 300px 300px 300px;
+    column-gap:30px;
+    }
+}
+
+.location::before{
+    content:url(location.png);
+}
+.contact::before{
+    content:url(location\ \(3\).png);
+
+}
+.gmail::before{
+    content:url(location\ \(2\).png);
+}
+
+    
+    footer{
+        
+        margin-top:0;
+        width:100vw;
+        height:100px;
+        background-color: purple;
+        border:none;
+        color:white;
+    }
+
+ .fa-facebook {
+    width:30px;
+    height:30px;
+    font-size:xx-large;
+  background:purple;
+  color: white;
+}
+       .fa-instagram {
+  background: purple;
+  color: white;
+  font-size:xx-large;
+}
+ .fa-twitter {
+  background-color: purple;
+  color: white;
+  font-size:xx-large;
+} 
+
+    </style>
+</head>
+<body>
+    <nav>
+        <img src="logo.png" width="100px" height="100px" alt="logo">
+        <a href="http://127.0.0.1:5500/makeover%20layout.html">Home</a>
+        <a href="http://127.0.0.1:5500/services%20makeover.html">Services</a>
+        <a href="http://127.0.0.1:5500/portfolio%20makeover.html">Portfolio</a>
+        <a href="http://127.0.0.1:5500/about%20makeover.html" target="_parent">AboutUs</a>
+        <a href="http://127.0.0.1:5500/Contact%20makeover.html">Contact</a>
+        <input class="searchbar"  style="text-align: left;" type="text" placeholder="Search">
+        <a href="http://127.0.0.1:5500/signup%20makeover.html"><i class="fa fa-user"></i></a> 
+        
+                   
+</nav>
+
+    <h1 style="text-align: center;">ABOUT US</h1>
+    <div class="container">
+        <div class="box1">
+        <h1>Quality Professionals For All Your Makeup And Hairstyling Needs</h1>
+        <p style="font-size: x-large;"> Get Reliable ANd Quality Service From Certified <br> Professionals With Satisfaction Guaranteed.</p>
+        <p style="font-size: large;">At BookingMyna All Our Professionals Are Qualified, Trained And <br>
+        Certified. Our Professionals Are On-Boarded Only On A Thorough <br> 
+    Evaluation And Passed By A Quality Score Given By A Senior Advisory <br>
+Panel Who Happens To Be The Best In The Industry. <br> 
+Not Only That, We Also Have Customer Pretection Included, Where <br>
+Customers Enjoy A Replacement Guarantee On All Replacement <br> 
+Requests Raised At Least 48 Hours Before The Booked Event Day. <br>
+Guaranteed Reversal Of Any Advance Payments Done By Client In An <br> 
+Event Of No Show From Any Booked Professional From BookingMyna.</p><br>
+<p style="font-size: x-large;">Happy Customers And Professionals Are Our Motto.</p>
+</div>
+<div class="box2">
+    <img src="about image.jpg" width="400" height="500" alt="about image">
+</div>
+    </div>
+    <h2 style="text-align: center;">Our Advisory Partners</h2>
+    <div class="container20">
+        
+        <div class="card20">
+            <img style="border-radius: 50%; border: 6px solid rgb(114, 87, 231); " src="about image2.jpg" width="300px" height="300px" alt="about image">
+            <h3>Sathyasree Sutari</h3>
+            <p>Course Director & Celebriy Makeup Artist</p>
+        </div>
+<div class="card21">
+    <p style="font-size: large;">All Our Professionals Have Passed A Quality Score Set By One Of The <br>
+         Top Rated Academies In The Country. First Foundation PRO <br>
+        Professionals Are Also Mentored On Quality Servicing Guidelines <br>
+    By <u>First Foundation PRO.</u></p>
+</div>
+</div>
+
+    
+
+
+    <div class="container8" style="color:white">
+<div class="box4">
+    <h2 >Quick Links</h2>
+    <ul type="none">
+        <li><a href="/home">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/services">Services</a></li>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/contact">Contact</a></li>
+
+    </ul>
+</div>
+<div class="box5">
+    <h2 >Services</h2>
+    <ul type="none">
+        <li><a href="/home">Mission</a></li>
+        <li><a href="/about">Integrations</a></li>
+        <li><a href="/services">Features</a></li>
+        <li><a href="/portfolio">Pricing</a></li>
+        <li><a href="/contact">Industries</a></li>
+</ul>
+</div>
+<div class="box6">
+    <h2 >Other Links</h2>
+    <ul type="none">
+        <li><a href="/home">Blog</a></li>
+        <li><a href="/about">Testimonials</a></li>
+        <li><a href="/services">Privacy Policy</a></li>
+        <li><a href="/portfolio">Cancellation and Refund</a></li>
+        <li><a href="/contact">Terms of Service</a></li>
+</ul>
+</div>
+<div class="box7">
+    <h2>Contact Info</h2>
+    <p class="location">8-2-686/DR/9,Banjara Hills, Hydrabad,<br> Telangana 500034</p>
+    <p class="contact">+91-869-011-0011</p>
+    <p class="gmail">bookingmyna@gmail.com</p>
+    </div>
+    </div>
+
+    
+    <footer>
+
+        <hr style="width:100%;"><br><br><br><br><br><br>
+        <p style="text-align: justify;">&copy;2008-2025 Makeover booking services.All Rights Reserved.</p>
+
+     <a href="#" class="fa fa-facebook"></a>
+ <a href="#" class="fa fa-twitter"></a>
+ <a href="#" class="fa fa-instagram"></a>
+</footer>
+
+</body>
+</html>
